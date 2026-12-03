@@ -83,8 +83,15 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: -0.01em;
 }
 
+/* the theme selects as white-on-black; keep the text dark on a clear light blue */
+::-moz-selection {
+  color: #111827;
+  background: #c4d6f6;
+}
+
 ::selection {
-  background: rgba(31, 79, 163, 0.16);
+  color: #111827;
+  background: #c4d6f6;
 }
 
 a {
