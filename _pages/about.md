@@ -19,7 +19,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-<div class="cv-block" markdown="1">
+<div class="cv-block about-block" markdown="1">
 Hi! I am **Haoxuan Xu (Harrison, 徐浩轩)**. 
 
 I am a first-year PhD student at the Hong Kong University of Science and Technology (HKUST), advised by [Prof. Yuan Liu](https://liuyuan-pal.github.io/) in the [Intelligent Graphics Lab](https://github.com/IGL-HKUST). I received my MPhil in Robotics and AI from HKUST (Guangzhou), advised by [Prof. Haoang Li](https://sites.google.com/view/haoangli/homepage). Previously, I earned my B.Eng. from the School of Information Science and Engineering at Shandong University ([Chongxin College](https://baike.baidu.com/item/%E5%B1%B1%E4%B8%9C%E5%A4%A7%E5%AD%A6%E5%B4%87%E6%96%B0%E5%AD%A6%E5%A0%82/20809738?fr=aladdin)), advised by [Prof. Yang Yang](https://faculty.sdu.edu.cn/yangyang/zh_CN/index.htm). My research focuses on embodied intelligence and computer vision, with an emphasis on perception, reasoning, and policy learning in dynamic real-world environments.
@@ -27,102 +27,90 @@ I am a first-year PhD student at the Hong Kong University of Science and Technol
 
 <span class='anchor' id='news'></span>
 <div class="cv-block news-block">
-  <h3 id="news-heading">📰 News</h3>
+  <h3 id="news-heading" class="section-title">📰 News</h3>
   <div class="news-scroll" role="region" aria-labelledby="news-heading" tabindex="0">
     <ul class="news-list">
-      <li><time datetime="2026-09">2026.09&nbsp;</time><span>Two papers (first / co-first author) accepted to <strong>NeurIPS 2026</strong>.</span></li>
-      <li><time datetime="2026-09">2026.09&nbsp;</time><span>Started my PhD at <strong>HKUST</strong>, advised by Prof. Yuan Liu.</span></li>
-      <li><time datetime="2026-06">2026.06&nbsp;</time><span>One co-first-author paper accepted to <strong>IROS 2026</strong>.</span></li>
-      <li><time datetime="2026-04">2026.04&nbsp;</time><span>One paper accepted to <strong>ICML 2026</strong>.</span></li>
-      <li><time datetime="2026-01">2026.01&nbsp;</time><span>One paper accepted to <strong>ICRA 2026</strong>.</span></li>
+      <li><time datetime="2026-09">2026.09</time><span>Two papers (first / co-first author) accepted to <strong>NeurIPS 2026</strong>.</span></li>
+      <li><time datetime="2026-09">2026.09</time><span>Started my PhD at <strong>HKUST</strong>, advised by Prof. Yuan Liu.</span></li>
+      <li><time datetime="2026-06">2026.06</time><span>One co-first-author paper accepted to <strong>IROS 2026</strong>.</span></li>
+      <li><time datetime="2026-04">2026.04</time><span>One paper accepted to <strong>ICML 2026</strong>.</span></li>
+      <li><time datetime="2026-01">2026.01</time><span>One paper accepted to <strong>ICRA 2026</strong>.</span></li>
     </ul>
   </div>
 </div>
 
 <span class='anchor' id='education'></span>
 <div class="cv-block cv-two-column">
-  <div style="flex: 1;">
-    <h3 style="margin-top: 0; margin-bottom: 20px; font-size: 1.25em; border-bottom: 2px solid #f3f4f6; padding-bottom: 8px;">🎓 Education</h3>
+  <div class="cv-column">
+    <h3 class="section-title">🎓 Education</h3>
 
-    <div style="display: flex; align-items: flex-start; margin-bottom: 18px;">
-      <div style="width: 35px; flex-shrink: 0; display: flex; justify-content: center; margin-right: 12px; padding-top: 2px;">
-        <img class="org-logo" src="https://HaoxuanXU1024.github.io/images/hkust.png" alt="HKUST">
-      </div>
-      <div style="flex-grow: 1;">
-        <div style="font-weight: 600; font-size: 1.1em; margin-bottom: 2px;">HKUST</div>
-        <div style="display: flex; justify-content: space-between; gap: 12px; font-size: 0.95em; color: #555;">
-          <span>PhD in <a href="https://github.com/IGL-HKUST">Intelligent Graphics Lab</a></span>
-          <span style="color: #888; white-space: nowrap;">2026.9 - Present</span>
+    <div class="cv-entry">
+      <div class="cv-entry__logo"><img class="org-logo" src="https://HaoxuanXU1024.github.io/images/hkust.png" alt="HKUST"></div>
+      <div class="cv-entry__body">
+        <div class="cv-entry__head">
+          <span class="cv-entry__title">HKUST</span>
+          <span class="cv-entry__date">2026.9 - Present</span>
         </div>
-      </div>
-    </div>
-    
-    <div style="display: flex; align-items: flex-start; margin-bottom: 18px;">
-      <div style="width: 35px; flex-shrink: 0; display: flex; justify-content: center; margin-right: 12px; padding-top: 2px;">
-        <img class="org-logo" src="https://HaoxuanXU1024.github.io/images/hkust.png" alt="HKUST(GZ)">
-      </div>
-      <div style="flex-grow: 1;">
-        <div style="font-weight: 600; font-size: 1.1em; margin-bottom: 2px;">HKUST(GZ)</div>
-        <div style="display: flex; justify-content: space-between; font-size: 0.95em; color: #555;">
-          <span>MPhil in Robotics and AI</span>
-          <span style="color: #888;">2024.9 - 2026.7</span>
-        </div>
+        <div class="cv-entry__meta">PhD in <a href="https://github.com/IGL-HKUST">Intelligent Graphics Lab</a></div>
       </div>
     </div>
 
-    <div style="display: flex; align-items: flex-start; margin-bottom: 0;">
-      <div style="width: 35px; flex-shrink: 0; display: flex; justify-content: center; margin-right: 12px; padding-top: 2px;">
-        <img class="org-logo" src="https://HaoxuanXU1024.github.io/images/SDU.jpg" alt="Shandong University">
-      </div>
-      <div style="flex-grow: 1;">
-        <div style="font-weight: 600; font-size: 1.1em; margin-bottom: 2px;">Shandong University</div>
-        <div style="display: flex; justify-content: space-between; font-size: 0.95em; color: #555;">
-          <span>B.Eng. in Communication Engineering</span>
-          <span style="color: #888;">2020.9 - 2024.6</span>
+    <div class="cv-entry">
+      <div class="cv-entry__logo"><img class="org-logo" src="https://HaoxuanXU1024.github.io/images/hkust.png" alt="HKUST(GZ)"></div>
+      <div class="cv-entry__body">
+        <div class="cv-entry__head">
+          <span class="cv-entry__title">HKUST(GZ)</span>
+          <span class="cv-entry__date">2024.9 - 2026.7</span>
         </div>
+        <div class="cv-entry__meta">MPhil in Robotics and AI</div>
+      </div>
+    </div>
+
+    <div class="cv-entry">
+      <div class="cv-entry__logo"><img class="org-logo" src="https://HaoxuanXU1024.github.io/images/SDU.jpg" alt="Shandong University"></div>
+      <div class="cv-entry__body">
+        <div class="cv-entry__head">
+          <span class="cv-entry__title">Shandong University</span>
+          <span class="cv-entry__date">2020.9 - 2024.6</span>
+        </div>
+        <div class="cv-entry__meta">B.Eng. in Communication Engineering</div>
       </div>
     </div>
   </div>
 
-  <div style="flex: 1;">
-    <h3 style="margin-top: 0; margin-bottom: 20px; font-size: 1.25em; border-bottom: 2px solid #f3f4f6; padding-bottom: 8px;">💼 Experience</h3>
+  <div class="cv-column">
+    <h3 class="section-title">💼 Experience</h3>
 
-    <div style="display: flex; align-items: flex-start; margin-bottom: 18px;">
-      <div style="width: 35px; flex-shrink: 0; display: flex; justify-content: center; margin-right: 12px; padding-top: 2px;">
-        <img class="org-logo org-logo-wide" src="https://HaoxuanXU1024.github.io/images/ace.png" alt="ACE Robotics">
-      </div>
-      <div style="flex-grow: 1;">
-        <div style="font-weight: 600; font-size: 1.1em; margin-bottom: 2px;">ACE Robotics</div>
-        <div style="display: flex; justify-content: space-between; gap: 12px; font-size: 0.95em; color: #555;">
-          <span>Research Intern advised by <a href="https://ethan7899.github.io/">Liang Pan</a></span>
-          <span style="color: #888; white-space: nowrap;">2026.4 - 2026.8</span>
+    <div class="cv-entry">
+      <div class="cv-entry__logo"><img class="org-logo org-logo-wide" src="https://HaoxuanXU1024.github.io/images/ace.png" alt="ACE Robotics"></div>
+      <div class="cv-entry__body">
+        <div class="cv-entry__head">
+          <span class="cv-entry__title">ACE Robotics</span>
+          <span class="cv-entry__date">2026.4 - 2026.8</span>
         </div>
+        <div class="cv-entry__meta">Research Intern advised by <a href="https://ethan7899.github.io/">Liang Pan</a></div>
       </div>
     </div>
 
-    <div style="display: flex; align-items: flex-start; margin-bottom: 18px;">
-      <div style="width: 35px; flex-shrink: 0; display: flex; justify-content: center; margin-right: 12px; padding-top: 2px;">
-        <img class="org-logo" src="https://HaoxuanXU1024.github.io/images/vivo.ico" alt="vivo">
-      </div>
-      <div style="flex-grow: 1;">
-        <div style="font-weight: 600; font-size: 1.1em; margin-bottom: 2px;">vivo</div>
-        <div style="display: flex; justify-content: space-between; font-size: 0.95em; color: #555;">
-          <span>Research Intern advised by Shuai Ren</span>
-          <span style="color: #888;">2026.1 - 2026.3</span>
+    <div class="cv-entry">
+      <div class="cv-entry__logo"><img class="org-logo" src="https://HaoxuanXU1024.github.io/images/vivo.ico" alt="vivo"></div>
+      <div class="cv-entry__body">
+        <div class="cv-entry__head">
+          <span class="cv-entry__title">vivo</span>
+          <span class="cv-entry__date">2026.1 - 2026.3</span>
         </div>
+        <div class="cv-entry__meta">Research Intern advised by Shuai Ren</div>
       </div>
     </div>
 
-    <div style="display: flex; align-items: flex-start; margin-bottom: 0;">
-      <div style="width: 35px; flex-shrink: 0; display: flex; justify-content: center; margin-right: 12px; padding-top: 2px;">
-        <img class="org-logo" src="https://HaoxuanXU1024.github.io/images/dji.ico" alt="DJI">
-      </div>
-      <div style="flex-grow: 1;">
-        <div style="font-weight: 600; font-size: 1.1em; margin-bottom: 2px;">DJI</div>
-        <div style="display: flex; justify-content: space-between; font-size: 0.95em; color: #555;">
-          <span>Image Algorithm Intern advised by Liang Yu</span>
-          <span style="color: #888;">2023.11 - 2024.4</span>
+    <div class="cv-entry">
+      <div class="cv-entry__logo"><img class="org-logo" src="https://HaoxuanXU1024.github.io/images/dji.ico" alt="DJI"></div>
+      <div class="cv-entry__body">
+        <div class="cv-entry__head">
+          <span class="cv-entry__title">DJI</span>
+          <span class="cv-entry__date">2023.11 - 2024.4</span>
         </div>
+        <div class="cv-entry__meta">Image Algorithm Intern advised by Liang Yu</div>
       </div>
     </div>
   </div>
@@ -141,14 +129,14 @@ If you are interested in any aspect of me, I am always open to discussions and c
 
 <span class='anchor' id='publications'></span>
 <div class="cv-block" markdown="1">
-# 📝 Publications <small style="font-size: 0.5em; font-weight: normal; color: #888;">(† denotes equal contribution)</small>
+# 📝 Publications <small class="section-note">(† denotes equal contribution)</small>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='{{ "/images/mvg_wam.png" | relative_url }}' alt="MVG-WAM geometry-aware world-action modeling framework" width="100%" loading="lazy"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--soft">Preprint</div><img src='{{ "/images/mvg_wam.png" | relative_url }}' alt="MVG-WAM geometry-aware world-action modeling framework" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [MVG-WAM: Multiple View Geometry-Aware World-Action Modeling for Robotic Manipulation](https://arxiv.org/abs/2609.37793)
 
-**ArXiv Preprint** · [Project & Demos](https://bobc-123.github.io/MVG-WAM/)
+**ArXiv Preprint** [Project & Demos](https://bobc-123.github.io/MVG-WAM/)
 
 Wenbo Chen†, Tianfu Li†, **Haoxuan Xu†**, et al.
 
@@ -156,12 +144,12 @@ Wenbo Chen†, Tianfu Li†, **Haoxuan Xu†**, et al.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='{{ "/images/slip_vla.png" | relative_url }}' alt="SLIP-VLA overview: single-step latent imagination and robot manipulation results" width="100%" loading="lazy"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--soft">Preprint</div><img src='{{ "/images/slip_vla.png" | relative_url }}' alt="SLIP-VLA overview: single-step latent imagination and robot manipulation results" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [SLIP-VLA: Single-Step Latent Imagination for Policy Learning in Vision-Language-Action Models](https://arxiv.org/abs/2609.33575)
 
-**ArXiv Preprint** · [Project & Demos](https://haoxuanxu1024.github.io/SLIP_VLA/)
+**ArXiv Preprint** [Project & Demos](https://haoxuanxu1024.github.io/SLIP_VLA/)
 
 Tianfu Li†, **Haoxuan Xu†**, Wenbo Chen†, et al.
 
@@ -169,7 +157,7 @@ Tianfu Li†, **Haoxuan Xu†**, Wenbo Chen†, et al.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='https://HaoxuanXU1024.github.io/images/hcsg.png' alt="HCSG" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--soft">Preprint</div><img src='https://HaoxuanXU1024.github.io/images/hcsg.png' alt="HCSG" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [HCSG: Human-Centric Semantic-Geometric Reasoning for Vision-Language Navigation](https://arxiv.org/abs/2605.13321)
@@ -182,7 +170,7 @@ Tianfu Li†, **Haoxuan Xu†**, Wenbo Chen†, et al.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='https://HaoxuanXU1024.github.io/images/mask_world_model.png' alt="Mask World Model" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='https://HaoxuanXU1024.github.io/images/mask_world_model.png' alt="Mask World Model" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Mask World Model: Predicting What Matters for Robust Robot Policy Learning](https://arxiv.org/abs/2604.19683)
@@ -208,7 +196,7 @@ Yi Liu, **Haoxuan Xu**, Hongbo Duan, Keyu Fan, Zhengyang Zhang, Peiyu Zhuang, Pe
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='https://HaoxuanXU1024.github.io/images/p3nav.png' alt="P3Nav" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--soft">Preprint</div><img src='https://HaoxuanXU1024.github.io/images/p3nav.png' alt="P3Nav" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [P<sup>3</sup>Nav: End-to-End Perception, Prediction and Planning for Vision-and-Language Navigation](https://arxiv.org/abs/2603.17459)
@@ -221,7 +209,7 @@ Tianfu Li†, Wenbo Chen†, **Haoxuan Xu†**, Xinhu Zheng, Haoang Li
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='https://HaoxuanXU1024.github.io/images/ekg_vln.png' alt="Event Knowledge VLN" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--soft">Preprint</div><img src='https://HaoxuanXU1024.github.io/images/ekg_vln.png' alt="Event Knowledge VLN" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Enhancing Vision-Language Navigation with Multimodal Event Knowledge from Real-World Indoor Tour Videos](https://arxiv.org/abs/2602.23937)
@@ -234,7 +222,7 @@ Tianfu Li†, Wenbo Chen†, **Haoxuan Xu†**, Xinhu Zheng, Haoang Li
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='https://HaoxuanXU1024.github.io/images/irpo.png' alt="IRPO" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--soft">Preprint</div><img src='https://HaoxuanXU1024.github.io/images/irpo.png' alt="IRPO" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [IRPO: Boosting Image Restoration via Post-training GRPO](https://arxiv.org/abs/2512.00814)
@@ -247,7 +235,7 @@ Tianfu Li†, Wenbo Chen†, **Haoxuan Xu†**, Xinhu Zheng, Haoang Li
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Journal</div><img src='https://HaoxuanXU1024.github.io/images/CDCDMA.jpg' alt="CDCDMA" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Journal</div><img src='https://HaoxuanXU1024.github.io/images/CDCDMA.jpg' alt="CDCDMA" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Cross-domain Car Detection Model with Integrated Convolutional Block Attention Mechanism](https://www.sciencedirect.com/science/article/pii/S0262885623002081)
@@ -260,7 +248,7 @@ Tianfu Li†, Wenbo Chen†, **Haoxuan Xu†**, Xinhu Zheng, Haoang Li
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Journal</div><img src='https://HaoxuanXU1024.github.io/images/emotion.jpg' alt="Earthquake Analysis" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Journal</div><img src='https://HaoxuanXU1024.github.io/images/emotion.jpg' alt="Earthquake Analysis" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [How did the Chinese Public Discuss the 2023 Türkiye-Syria Earthquake and the Humanitarian Response on Social Media? A Topical and Sentimental Analysis](https://link.springer.com/article/10.1007/s13753-025-00641-6)
@@ -273,7 +261,7 @@ Mengfan Shen, **Haoxuan Xu**, Hongbing Liu and Ziqiang Han
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Journal</div><img src='https://HaoxuanXU1024.github.io/images/Multimodal_survey.jpg' alt="Multimodal Survey" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Journal</div><img src='https://HaoxuanXU1024.github.io/images/Multimodal_survey.jpg' alt="Multimodal Survey" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Multimodal Sentiment Analysis: A Survey](https://www.sciencedirect.com/science/article/pii/S0141938223001968)
@@ -286,7 +274,7 @@ Songning Lai, Xifeng Hu, **Haoxuan Xu**, Zhaoxia Ren and Zhi Liu
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Journal</div><img src='https://HaoxuanXU1024.github.io/images/MG_KG.jpg' alt="MG-KG" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Journal</div><img src='https://HaoxuanXU1024.github.io/images/MG_KG.jpg' alt="MG-KG" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [MG-KG: Unsupervised video anomaly detection based on motion guidance and knowledge graph](https://www.sciencedirect.com/science/article/pii/S026288562500232X)
@@ -304,7 +292,7 @@ Qiyue Sun, Yang Yang, **Haoxuan Xu**, Zezhou Li, Yunxia Liu and Hongjun Wang
 <div class="cv-block" markdown="1">
 # 🔭 Projects
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">RBM Project</div><img src='https://HaoxuanXU1024.github.io/images/667.gif' alt="Service Robot" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--soft">RBM Project</div><img src='https://HaoxuanXU1024.github.io/images/667.gif' alt="Service Robot" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Research and Development of Embodied AI-based Multi-terrain Service Robot**
@@ -327,6 +315,6 @@ Qiyue Sun, Yang Yang, **Haoxuan Xu**, Zezhou Li, Yunxia Liu and Hongjun Wang
 
 <span class='anchor' id='service'></span>
 <div class="cv-block service-block">
-  <h3>🤝 Service</h3>
+  <h3 class="section-title">🤝 Service</h3>
   <p><strong>Reviewer:</strong> ICLR, ICRA, AAAI, and IEEE Robotics and Automation Letters (RA-L).</p>
 </div>

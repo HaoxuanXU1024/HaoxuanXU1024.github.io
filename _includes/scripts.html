@@ -4,84 +4,123 @@
 {% include fetch_google_scholar_stats.html %}
 
 <script>
-(function() {
-  if (window.innerWidth <= 768) return;
+(function () {
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var masthead = document.querySelector('.masthead');
 
-  /* ── Click: Sparkle Burst ── */
-  document.addEventListener('click', function(e) {
-    var colors = ['#6394e7', '#93b5f5', '#4a7de0', '#a8c4f7', '#7da8ef'];
-    for (var i = 0; i < 8; i++) {
-      var s = document.createElement('div');
-      s.className = 'click-spark';
-      s.style.background = colors[Math.floor(Math.random() * colors.length)];
-      var angle = (Math.PI * 2 / 8) * i + (Math.random() - 0.5) * 0.5;
-      var dist = 18 + Math.random() * 28;
-      s.style.left = e.clientX + 'px';
-      s.style.top  = e.clientY + 'px';
-      s.style.setProperty('--tx', Math.cos(angle) * dist + 'px');
-      s.style.setProperty('--ty', Math.sin(angle) * dist + 'px');
-      document.body.appendChild(s);
-      setTimeout(function() { s.remove(); }, 600);
+  function headerOffset() {
+    return (masthead ? masthead.offsetHeight : 0) + 16;
+  }
+
+  /* Section anchors are empty spans that kramdown wraps in <p>; the card right after is the section. */
+  function sectionFor(id) {
+    var anchor = id && document.getElementById(id);
+    if (!anchor) return null;
+    var wrap = anchor.parentElement && anchor.parentElement.tagName === 'P' ? anchor.parentElement : anchor;
+    return wrap.nextElementSibling || anchor;
+  }
+
+  /* ── In-page links: native smooth scroll that lands just below the sticky bar ── */
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var link = e.target.closest && e.target.closest('a[href*="#"]');
+    if (!link || link.origin !== location.origin || link.pathname !== location.pathname || !link.hash) return;
+    var target = sectionFor(decodeURIComponent(link.hash.slice(1)));
+    if (!target) return;
+
+    e.preventDefault();
+    e.stopPropagation(); /* capture phase: keeps the theme's jQuery scroller from also firing */
+    var top = target.getBoundingClientRect().top + window.pageYOffset - headerOffset();
+    window.scrollTo({ top: top < 40 ? 0 : top, behavior: reduceMotion ? 'auto' : 'smooth' });
+    if (history.replaceState) history.replaceState(null, '', link.hash);
+
+    var menu = document.querySelector('#site-nav .hidden-links');
+    if (menu && menu.contains(link)) {
+      menu.classList.add('hidden');
+      var btn = document.querySelector('#site-nav button');
+      if (btn) btn.classList.remove('close');
     }
-  });
+  }, true);
 
-  /* ── Paragraph hover (intro, research, honors) ── */
-  var textSel = '.cv-block > p, .cv-block > ul > li, .cv-block > ol > li';
-  document.querySelectorAll(textSel).forEach(function(el) {
-    if (!el.textContent.trim() || el.closest('.paper-box')) return;
-    el.style.transition = 'transform 0.3s cubic-bezier(.25,.46,.45,.94), background-color 0.3s ease, padding-left 0.3s ease';
-    el.style.borderRadius = '4px';
-    el.addEventListener('mouseenter', function() {
-      this.style.transform = 'translateX(2px)';
-      this.style.backgroundColor = 'rgba(99,148,231,0.04)';
-      this.style.paddingLeft = '4px';
-    });
-    el.addEventListener('mouseleave', function() {
-      this.style.transform = '';
-      this.style.backgroundColor = '';
-      this.style.paddingLeft = '';
-    });
-  });
+  /* ── Scroll state: frosted top bar + current-section highlight in the nav ── */
+  var spy = [].slice.call(document.querySelectorAll('#site-nav a[href*="#"]'))
+    .filter(function (a) { return !a.closest('.masthead__menu-home-item'); })
+    .map(function (a) { return { link: a, el: sectionFor(decodeURIComponent(a.hash.slice(1))) }; })
+    .filter(function (s) { return s.el; });
 
-  /* ── Education & Experience entries ── */
-  document.querySelectorAll('.cv-block div[style*="align-items: flex-start"]').forEach(function(entry) {
-    entry.style.transition = 'transform 0.3s cubic-bezier(.25,.46,.45,.94), background-color 0.3s ease';
-    entry.style.borderRadius = '8px';
-    entry.style.padding = '6px 8px';
-    entry.style.margin = '0 -8px';
-    entry.addEventListener('mouseenter', function() {
-      this.style.transform = 'translateX(3px)';
-      this.style.backgroundColor = 'rgba(99,148,231,0.05)';
-    });
-    entry.addEventListener('mouseleave', function() {
-      this.style.transform = '';
-      this.style.backgroundColor = '';
-    });
-  });
+  function onScroll() {
+    var y = window.pageYOffset;
+    if (masthead) masthead.classList.toggle('is-scrolled', y > 4);
 
-  /* ── Paper-box items (publications/projects): unified highlight ── */
-  document.querySelectorAll('.paper-box').forEach(function(box) {
-    box.style.transition = 'transform 0.3s cubic-bezier(.25,.46,.45,.94), background-color 0.3s ease, box-shadow 0.3s ease';
-    box.style.borderRadius = '10px';
-    box.style.padding = '1.5em 1em';
-    box.addEventListener('mouseenter', function() {
-      this.style.transform = 'translateX(3px)';
-      this.style.backgroundColor = 'rgba(99,148,231,0.05)';
-      this.style.boxShadow = '0 4px 16px rgba(99,148,231,0.08)';
+    var line = headerOffset() + window.innerHeight * 0.25;
+    var current = null;
+    for (var i = 0; i < spy.length; i++) {
+      if (spy[i].el.getBoundingClientRect().top <= line) current = spy[i];
+    }
+    if (spy.length && window.innerHeight + y >= document.documentElement.scrollHeight - 4) {
+      current = spy[spy.length - 1];
+    }
+    spy.forEach(function (s) {
+      var on = s === current;
+      s.link.classList.toggle('is-active', on);
+      if (on) s.link.setAttribute('aria-current', 'true'); else s.link.removeAttribute('aria-current');
     });
-    box.addEventListener('mouseleave', function() {
-      this.style.transform = '';
-      this.style.backgroundColor = '';
-      this.style.boxShadow = '';
+  }
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function () { ticking = false; onScroll(); });
+  }, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  /* ── News: fade the bottom edge only while there is more to scroll ── */
+  var news = document.querySelector('.news-scroll');
+  if (news) {
+    var updateNews = function () {
+      news.classList.toggle('is-end', news.scrollTop + news.clientHeight >= news.scrollHeight - 2);
+    };
+    news.addEventListener('scroll', updateNews, { passive: true });
+    updateNews();
+  }
+
+  /* ── Gentle reveal for cards and papers below the fold ── */
+  if (!reduceMotion && 'IntersectionObserver' in window) {
+    var fold = window.innerHeight;
+    var items = [].slice.call(document.querySelectorAll('.cv-block, .paper-box')).filter(function (el) {
+      return !el.querySelector('.paper-box') && el.getBoundingClientRect().top > fold;
     });
-  });
+    var io = new IntersectionObserver(function (entries) {
+      var shown = 0;
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target;
+        var delay = Math.min(shown++, 4) * 70;
+        el.style.transitionDelay = delay + 'ms';
+        el.classList.add('is-visible');
+        io.unobserve(el);
+        setTimeout(function () { el.style.transitionDelay = ''; }, 800 + delay);
+      });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+    items.forEach(function (el) {
+      el.classList.add('reveal');
+      io.observe(el);
+    });
+  }
 
-  /* ── Links: micro shift ── */
-  document.querySelectorAll('.paper-box-text a, .cv-block a').forEach(function(link) {
-    link.style.transition = 'transform 0.25s ease';
-    link.addEventListener('mouseenter', function() { this.style.transform = 'translateX(1px)'; });
-    link.addEventListener('mouseleave', function() { this.style.transform = ''; });
-  });
-
+  /* ── Soft ring on click (mouse only) ── */
+  if (!reduceMotion && window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.addEventListener('pointerdown', function (e) {
+      if (e.button !== 0) return;
+      var ring = document.createElement('span');
+      ring.className = 'click-ripple';
+      ring.style.left = e.clientX + 'px';
+      ring.style.top = e.clientY + 'px';
+      document.body.appendChild(ring);
+      ring.addEventListener('animationend', function () { ring.remove(); });
+    }, { passive: true });
+  }
 })();
 </script>
